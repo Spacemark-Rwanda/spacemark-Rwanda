@@ -1,0 +1,550 @@
+export default function SpacemarkRwandaWebsite() {
+  const dashboardFeatures = [
+    'Secure Admin Login System',
+    'Client Inquiry Database',
+    'Project Image Uploads',
+    'WhatsApp Live Chat',
+    'Online Quotation Calculator',
+    'Project Progress Tracking',
+    'Invoice & EBM Integration',
+    'Employee Management System',
+    'AI Customer Assistant',
+    'Multi-language Support',
+    'Content Management System',
+    'Mobile App Ready Architecture',
+  ];
+  const darkMode = true;
+  const services = [
+    {
+      title: 'Construction Permits & Feasibility',
+      desc: 'Fast-track building permits, geotechnical reports, and environmental impact assessments delivered with regulatory precision.',
+    },
+    {
+      title: 'Architectural Design & Planning',
+      desc: 'Modern architectural drafting, structural design, landscape architecture, and urban planning services.',
+    },
+    {
+      title: 'Civil Engineering & Construction',
+      desc: 'Residential homes, high-rise buildings, bridges, railways, subways, renovations, and infrastructure development.',
+    },
+    {
+      title: 'Finishing & Material Supply',
+      desc: 'Premium finishing works, painting, decoration, post-construction cleaning, and construction material distribution.',
+    },
+  ];
+
+  const projects = [
+    'Residential & Luxury Homes',
+    'Commercial Complexes',
+    'Infrastructure & Bridges',
+    'Urban Development Projects',
+    'Swimming Pools & Leisure Spaces',
+    'Modern Renovations',
+  ];
+
+  return (
+    <div className={darkMode ? "min-h-screen bg-gray-950 text-white font-sans" : "min-h-screen bg-white text-gray-800 font-sans"}>
+      {/* Header */}
+      <header className={darkMode ? "fixed top-0 left-0 w-full bg-black/90 backdrop-blur-sm shadow-sm z-50 border-b border-gray-800" : "fixed top-0 left-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50"}>
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div>
+            <h1 className="text-2xl font-extrabold tracking-wide text-black">
+              <div className="flex items-center gap-4">
+              <img
+                src="/logo.jpg"
+                alt="SPACEMARK Rwanda Logo"
+                className="w-20 h-20 object-contain rounded-2xl bg-white p-1 shadow-lg"
+              />
+              <div>
+                <h1 className="text-2xl font-extrabold tracking-wide">
+                  SPACEMARK-Rwanda LTD
+                </h1>
+                <p className="text-sm text-gray-400">
+                  Your Vision. Our Design. Built to Last.
+                </p>
+              </div>
+            </div>
+            </h1>
+            <p className="text-sm text-gray-500">
+              Your Vision. Our Design. Built to Last.
+            </p>
+          </div>
+
+          <nav className="hidden md:flex gap-8 font-medium">
+            <a href="#about" className="hover:text-orange-600 transition">About</a>
+            <a href="#services" className="hover:text-orange-600 transition">Services</a>
+            <a href="#projects" className="hover:text-orange-600 transition">Projects</a>
+            <a href="#contact" className="hover:text-orange-600 transition">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <section className="relative h-screen flex items-center justify-center bg-gradient-to-r from-gray-900 via-gray-800 to-black text-white px-6 overflow-hidden">
+        <div className="absolute inset-0 opacity-20 bg-gray-800"></div>
+
+        <div className="relative z-10 max-w-4xl text-center">
+          <h2 className="text-5xl md:text-7xl font-black leading-tight mb-6">
+            Building Rwanda’s Future
+          </h2>
+
+          <p className="text-xl md:text-2xl text-gray-200 mb-10 leading-relaxed">
+            End-to-end engineering, architecture, infrastructure, and construction solutions designed for excellence, speed, and compliance.
+          </p>
+
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <a
+              href="#contact"
+              className="bg-orange-600 hover:bg-orange-700 transition px-8 py-4 rounded-2xl text-lg font-semibold shadow-lg"
+            >
+              Request a Quote
+            </a>
+
+            <a
+              href="tel:+250783700432"
+              className="border border-white hover:bg-white hover:text-black transition px-8 py-4 rounded-2xl text-lg font-semibold"
+            >
+              Call Us Now
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {/* About */}
+      <section id="about" className="py-24 px-6 bg-gray-50">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+          <div>
+            <h3 className="text-4xl font-extrabold text-blue-500 mb-6">
+              About SPACEMARK-Rwanda LTD
+            </h3>
+
+            <p className="text-lg leading-8 text-gray-600 mb-6">
+              SPACEMARK-Rwanda LTD is a fully registered private engineering, construction, and consultancy company operating under the laws of the Republic of Rwanda.
+            </p>
+
+            <p className="text-lg leading-8 text-gray-600 mb-6">
+              We bridge the gap between architectural vision, regulatory compliance, and structural execution by delivering integrated solutions from concept to completion.
+            </p>
+
+            <div className="grid grid-cols-2 gap-6 mt-10">
+              <div className="bg-white p-6 rounded-2xl shadow-sm">
+                <h4 className="text-3xl font-black text-orange-600">25</h4>
+                <p className="mt-2 font-medium">Days Permit Delivery</p>
+              </div>
+
+              <div className="bg-white p-6 rounded-2xl shadow-sm">
+                <h4 className="text-3xl font-black text-orange-600">100%</h4>
+                <p className="mt-2 font-medium">Regulatory Compliance</p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-white rounded-3xl p-10 shadow-xl border border-gray-100">
+            <h4 className="text-2xl font-bold mb-6">Company Information</h4>
+
+            <div className="space-y-4 text-gray-700">
+              <div>
+                <span className="font-semibold">Official Name:</span> SPACEMARK-Rwanda LTD
+              </div>
+
+              <div>
+                <span className="font-semibold">TIN:</span> 156321768
+              </div>
+
+              <div>
+                <span className="font-semibold">Registration Date:</span> May 13, 2026
+              </div>
+
+              <div>
+                <span className="font-semibold">Category:</span> PRIVATE
+              </div>
+
+              <div>
+                <span className="font-semibold">Location:</span> Nyakabungo, Gasanze, Nduba, Gasabo, Kigali, Rwanda
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Services */}
+      <section id="services" className="py-24 px-6 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h3 className="text-4xl font-bold mb-4">Our Services</h3>
+            <p className="text-gray-600 max-w-3xl mx-auto text-lg leading-8">
+              We provide complete engineering and construction solutions from feasibility studies and architectural planning to infrastructure development and finishing works.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {services.map((service, index) => (
+              <div
+                key={index}
+                className="bg-gray-50 rounded-3xl p-8 hover:shadow-lg transition duration-300 border border-gray-100"
+              >
+                <div className="w-14 h-14 rounded-2xl bg-orange-100 flex items-center justify-center mb-6 text-orange-600 text-2xl font-bold">
+                  {index + 1}
+                </div>
+
+                <h4 className="text-2xl font-extrabold text-blue-500 mb-4">
+                  {service.title}
+                </h4>
+
+                <p className="text-gray-600 leading-7">
+                  {service.desc}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* CEO Section */}
+      <section className="py-24 px-6 bg-gray-900 text-white">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+          <div>
+            <h3 className="text-4xl font-extrabold text-blue-500 mb-6">
+              Leadership & Governance
+            </h3>
+
+            <div className="space-y-8">
+              <div>
+                <h4 className="text-2xl font-semibold text-orange-400">
+                  Emmanuel HABUMUKUNZI
+                </h4>
+                <p className="text-lg text-gray-300 mb-2">
+                  Founder, CEO & Managing Director
+                </p>
+                <p className="text-gray-400 leading-7">
+                  Oversees strategic direction, engineering execution, financial management, and daily company operations.
+                </p>
+              </div>
+
+              <div>
+                <h4 className="text-2xl font-semibold text-orange-400">
+                  Francoise UMUBYEYI
+                </h4>
+                <p className="text-lg text-gray-300 mb-2">
+                  Company Secretary & Legal Advisor
+                </p>
+                <p className="text-gray-400 leading-7">
+                  Responsible for statutory compliance, legal counsel, contract review, and corporate registry management.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-gray-800 rounded-3xl p-10 border border-gray-700">
+            <h4 className="text-3xl font-bold mb-8 text-orange-400">
+              Why Choose Us?
+            </h4>
+
+            <ul className="space-y-6 text-gray-300 leading-7 text-lg">
+              <li>✔ All-in-one accountability from permits to finishing</li>
+              <li>✔ 25-day construction permit workflow</li>
+              <li>✔ Professional engineering and infrastructure expertise</li>
+              <li>✔ Strict compliance with RRA and RDB regulations</li>
+              <li>✔ High-quality construction materials and workmanship</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Projects */}
+      <section id="projects" className="py-24 px-6 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h3 className="text-4xl font-bold mb-4">
+              Featured Project Categories
+            </h3>
+
+            <p className="text-gray-600 text-lg max-w-3xl mx-auto">
+              Our expertise spans across residential, commercial, industrial, and public infrastructure developments.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {projects.map((project, index) => (
+              <div
+                key={index}
+                className="group relative overflow-hidden rounded-3xl h-64 bg-black"
+              >
+                <div className="absolute inset-0 bg-gradient-to-br from-gray-800 to-black group-hover:scale-110 transition duration-300 opacity-90"></div>
+
+                <div className="relative z-10 h-full flex items-end p-8 bg-gradient-to-t from-black/80 to-transparent">
+                  <h4 className="text-white text-2xl font-bold">
+                    {project}
+                  </h4>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Contact */}
+      <section id="contact" className="py-24 px-6 bg-gray-950">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-14">
+          <div>
+            <h3 className="text-4xl font-extrabold text-blue-500 mb-6">
+              Let’s Build Together
+            </h3>
+
+            <p className="text-lg text-gray-600 leading-8 mb-10">
+              Contact SPACEMARK-Rwanda LTD today for construction, engineering, architectural design, permits, infrastructure, and consultancy services.
+            </p>
+
+            <div className="space-y-6 text-lg mb-10">
+              <div>
+                <span className="font-bold">Phone:</span> +250 783 700 432
+              </div>
+
+              <div>
+                <span className="font-bold">Email:</span> spacemarkrwanda@gmail.com
+              </div>
+
+              <div>
+                <span className="font-bold">Address:</span> Nyakabungo, Gasanze, Nduba, Gasabo, Kigali, Rwanda
+              </div>
+            </div>
+
+            <div className="rounded-3xl overflow-hidden border border-gray-800 shadow-xl mb-10">
+              <div className="w-full h-[300px] rounded-3xl bg-gray-800 flex items-center justify-center text-center p-6">
+                <div>
+                  <h4 className="text-2xl font-bold text-white mb-4">
+                    SPACEMARK Rwanda Location
+                  </h4>
+                  <p className="text-gray-300">
+                    Nyakabungo, Gasanze, Nduba, Gasabo, Kigali, Rwanda
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-gray-900 rounded-3xl p-10 shadow-sm border border-gray-800">
+            <form
+              className="space-y-6"
+              action="https://formsubmit.co/spacemarkrwanda@gmail.com"
+              method="POST"
+            >
+              <div>
+                <label className="block mb-2 font-semibold">Full Name</label>
+                <input
+                  type="text"
+                  className="w-full p-4 rounded-2xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  placeholder="Enter your name"
+                />
+              </div>
+
+              <div>
+                <label className="block mb-2 font-semibold">Phone Number</label>
+                <input
+                  type="text"
+                  className="w-full p-4 rounded-2xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  placeholder="Enter your phone"
+                />
+              </div>
+
+              <div>
+                <label className="block mb-2 font-semibold">Email Address</label>
+                <input
+                  type="email"
+                  className="w-full p-4 rounded-2xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  placeholder="Enter your email"
+                />
+              </div>
+
+              <div>
+                <label className="block mb-2 font-semibold">Project Details</label>
+                <textarea
+                  rows="5"
+                  className="w-full p-4 rounded-2xl border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
+                  placeholder="Tell us about your project"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                className="w-full bg-orange-600 hover:bg-orange-700 transition text-white py-4 rounded-2xl text-lg font-semibold shadow-lg"
+              >
+                Send Inquiry
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      {/* Advanced Features Section */}
+      <section className="py-24 px-6 bg-black border-t border-gray-800">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h3 className="text-4xl font-bold mb-4 text-white">
+              Advanced Digital Infrastructure
+            </h3>
+
+            <p className="text-gray-400 text-lg max-w-4xl mx-auto leading-8">
+              SPACEMARK-Rwanda LTD is powered by a modern digital ecosystem designed to streamline construction management, customer communication, project tracking, and financial operations.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {dashboardFeatures.map((feature, index) => (
+              <div
+                key={index}
+                className="bg-gray-950 border border-gray-800 rounded-3xl p-8 shadow-xl hover:border-orange-500 transition"
+              >
+                <div className="w-14 h-14 rounded-2xl bg-orange-600 flex items-center justify-center text-white text-2xl font-bold mb-6">
+                  {index + 1}
+                </div>
+
+                <h4 className="text-2xl font-bold text-white mb-4">
+                  {feature}
+                </h4>
+
+                <p className="text-gray-400 leading-7">
+                  Enterprise-grade technology integration built specifically for construction operations and engineering workflows.
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Client Portal */}
+      <section className="py-24 px-6 bg-gray-950 border-t border-gray-800">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+          <div>
+            <h3 className="text-4xl font-extrabold text-blue-500 mb-6 text-white">
+              Smart Client Portal
+            </h3>
+
+            <p className="text-gray-400 text-lg leading-8 mb-8">
+              Clients can securely access project timelines, invoices, quotations, architectural drawings, and construction progress updates from anywhere.
+            </p>
+
+            <ul className="space-y-5 text-gray-300 text-lg">
+              <li>✔ Secure client accounts & authentication</li>
+              <li>✔ Real-time construction progress monitoring</li>
+              <li>✔ Download invoices and project documents</li>
+              <li>✔ Request revisions and consultations online</li>
+              <li>✔ Integrated WhatsApp communication</li>
+            </ul>
+          </div>
+
+          <div className="bg-black rounded-3xl p-10 border border-gray-800 shadow-lg">
+            <div className="space-y-6">
+              <div className="bg-gray-900 rounded-2xl p-6 border border-gray-800">
+                <h4 className="text-white text-xl font-bold mb-2">Project Status</h4>
+                <div className="w-full bg-gray-800 rounded-full h-4 overflow-hidden">
+                  <div className="bg-orange-500 h-full w-[78%]"></div>
+                </div>
+                <p className="text-gray-400 mt-3">78% Completed</p>
+              </div>
+
+              <div className="bg-gray-900 rounded-2xl p-6 border border-gray-800">
+                <h4 className="text-white text-xl font-bold mb-2">Latest Invoice</h4>
+                <p className="text-gray-400">Invoice #SM-2026-008</p>
+                <p className="text-orange-400 mt-2 font-semibold">Paid Successfully</p>
+              </div>
+
+              <div className="bg-gray-900 rounded-2xl p-6 border border-gray-800">
+                <h4 className="text-white text-xl font-bold mb-2">Assigned Engineer</h4>
+                <p className="text-gray-400">Civil Engineering Department</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Technology Stack */}
+      <section className="py-24 px-6 bg-black border-t border-gray-800">
+        <div className="max-w-7xl mx-auto text-center">
+          <h3 className="text-4xl font-extrabold text-blue-500 mb-6 text-white">
+            Enterprise Technology Stack
+          </h3>
+
+          <p className="text-gray-400 text-lg max-w-4xl mx-auto mb-16 leading-8">
+            Built with modern cloud infrastructure for scalability, speed, security, and future expansion.
+          </p>
+
+          <div className="grid md:grid-cols-4 gap-8">
+            <div className="bg-gray-950 rounded-3xl p-8 border border-gray-800">
+              <h4 className="text-orange-500 text-2xl font-extrabold text-blue-500 mb-4">Frontend</h4>
+              <p className="text-gray-400">React.js + Tailwind CSS</p>
+            </div>
+
+            <div className="bg-gray-950 rounded-3xl p-8 border border-gray-800">
+              <h4 className="text-orange-500 text-2xl font-extrabold text-blue-500 mb-4">Backend</h4>
+              <p className="text-gray-400">Node.js + Express API</p>
+            </div>
+
+            <div className="bg-gray-950 rounded-3xl p-8 border border-gray-800">
+              <h4 className="text-orange-500 text-2xl font-extrabold text-blue-500 mb-4">Database</h4>
+              <p className="text-gray-400">PostgreSQL + Firebase</p>
+            </div>
+
+            <div className="bg-gray-950 rounded-3xl p-8 border border-gray-800">
+              <h4 className="text-orange-500 text-2xl font-extrabold text-blue-500 mb-4">Hosting</h4>
+              <p className="text-gray-400">Vercel + Cloudflare</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer className="bg-black text-gray-400 py-10 px-6">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between gap-6 items-center">
+          <div>
+            <h4 className="text-white text-2xl font-bold mb-2">
+              SPACEMARK-Rwanda LTD
+            </h4>
+            <p>Your Vision. Our Design. Built to Last.</p>
+          </div>
+
+          <div className="text-center md:text-right">
+            <p>www.spacemarkrwanda.com</p>
+            <p>© 2026 SPACEMARK-Rwanda LTD. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+
+      {/* Admin Dashboard Preview */}
+      <section className="py-24 px-6 bg-gray-900 border-t border-gray-800">
+        <div className="max-w-7xl mx-auto">
+          <div className="text-center mb-16">
+            <h3 className="text-4xl font-bold mb-4 text-white">
+              Admin Dashboard
+            </h3>
+            <p className="text-gray-400 text-lg max-w-3xl mx-auto">
+              Manage inquiries, projects, quotations, and customer requests through a centralized management dashboard.
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-4 gap-8">
+            <div className="bg-black rounded-3xl p-8 border border-gray-800 shadow-xl">
+              <h4 className="text-4xl font-black text-orange-500 mb-2">128</h4>
+              <p className="text-gray-400">Client Inquiries</p>
+            </div>
+
+            <div className="bg-black rounded-3xl p-8 border border-gray-800 shadow-xl">
+              <h4 className="text-4xl font-black text-orange-500 mb-2">42</h4>
+              <p className="text-gray-400">Active Projects</p>
+            </div>
+
+            <div className="bg-black rounded-3xl p-8 border border-gray-800 shadow-xl">
+              <h4 className="text-4xl font-black text-orange-500 mb-2">17</h4>
+              <p className="text-gray-400">Permit Requests</p>
+            </div>
+
+            <div className="bg-black rounded-3xl p-8 border border-gray-800 shadow-xl">
+              <h4 className="text-4xl font-black text-orange-500 mb-2">94%</h4>
+              <p className="text-gray-400">Customer Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
